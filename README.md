@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Dinh Phong Nguyen 👋
 
-<!--
-**epauengi/epauengi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Software Engineering student at University of Information Technology - VNUHCM.
+I am interested in Full Stack Development, Web Applications, Databases, and AI-assisted software development.
 
-Here are some ideas to get you started:
+## 🎯 Career Goal
+I aim to become a Full Stack Engineer who can build complete, practical, and user-focused web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Frontend: HTML, CSS, JavaScript, React
+- Backend: Node.js, ASP.NET / C#, Python
+- Database: PostgreSQL, SQL Server, MySQL
+- Tools: Git, GitHub, VS Code, DBeaver
+
+## 📫 Contact
+- Email: your-email@example.com
+- LinkedIn: your-linkedin
