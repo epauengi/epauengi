@@ -40,7 +40,7 @@ A Japanese learning platform that brings dictionary search, kanji study, reading
 
 **Stack:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL / Supabase · Turso / libSQL · IndexedDB · AI APIs
 
-**Repository:** https://github.com/epauengi/YomuJi
+**Repository:** https://github.com/epauengi/YomuJi  
 **Live:** https://yomuji.vercel.app
 
 ---
