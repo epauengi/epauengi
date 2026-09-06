@@ -116,7 +116,6 @@ A cinematic React application focused on visual interaction, API orchestration, 
 - deepening full-stack application architecture and backend fundamentals
 - learning more about cloud infrastructure and application security
 - building user-focused products with reliable, maintainable systems
-- studying Japanese toward **JLPT N3**
 
 ## Portfolio
 
