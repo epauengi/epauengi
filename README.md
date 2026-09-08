@@ -16,7 +16,7 @@
 
 - 🎓 Information Technology undergraduate at **UIT — VNU-HCM**, graduating in **2028**
 - 🧩 I build practical web applications, browser extensions, and AI-assisted tools
-- 🌱 Currently strengthening my **backend, cloud, and application security** fundamentals
+- 🌱 Currently strengthening my **frontend, backend, cloud, and application security** fundamentals
 - 🇯🇵 Learning Japanese and aiming for a **software engineering career in Japan**
 
 ## Tech Stack
@@ -59,11 +59,6 @@
     <img height="165" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=epauengi&show_icons=true&hide_border=true" />
   </picture>
 </p>
-
-## Current Focus
-
-`Backend Architecture` · `Cloud Infrastructure` · `Application Security` · `Japanese`
-
 ---
 
 <p align="center">
