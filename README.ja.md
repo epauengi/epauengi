@@ -49,14 +49,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=epauengi&layout=compact&langs_count=6&hide_border=true&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=epauengi&layout=compact&langs_count=6&hide_border=true&theme=default" />
-    <img height="165" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=epauengi&layout=compact&langs_count=6&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=epauengi&layout=compact&langs_count=6&hide_border=true&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=epauengi&layout=compact&langs_count=6&hide_border=true&theme=default" />
+    <img height="165" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=epauengi&layout=compact&langs_count=6&hide_border=true" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=epauengi&show_icons=true&hide_border=true&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=epauengi&show_icons=true&hide_border=true&theme=default" />
-    <img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=epauengi&show_icons=true&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=epauengi&show_icons=true&hide_border=true&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=epauengi&show_icons=true&hide_border=true&theme=default" />
+    <img height="165" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=epauengi&show_icons=true&hide_border=true" />
   </picture>
 </p>
 
