@@ -16,7 +16,7 @@
 
 - 🎓 **UIT — VNU-HCM** で情報技術を専攻しており、**2028年卒業予定**です
 - 🧩 Webアプリ、ブラウザ拡張、AIを活用した実用的なプロダクトを開発しています
-- 🌱 現在は **バックエンド、クラウド、アプリケーションセキュリティ** の基礎を強化しています
+- 🌱 現在は **フロントエンド、バックエンド、クラウド、アプリケーションセキュリティ** の基礎を強化しています
 - 🇯🇵 日本語を学習しており、将来は **日本でソフトウェアエンジニアとして働くこと** を目指しています
 
 ## 技術スタック
@@ -59,11 +59,6 @@
     <img height="165" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=epauengi&show_icons=true&hide_border=true" />
   </picture>
 </p>
-
-## 現在の学習テーマ
-
-`Backend Architecture` · `Cloud Infrastructure` · `Application Security` · `日本語`
-
 ---
 
 <p align="center">
